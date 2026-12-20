@@ -1,5 +1,15 @@
 # IRTM Tutorial Codebase Guide for AI Agents
 
+## Cyber scans: Git and internet exposure
+
+As part of every cyber/vulnerability scan, do not stop at network checks: begin with a read-only secret-exposure review of every Git repository under
+`C:\Users\jcsch\Documents\Python`, including current files, accessible public/private remotes, available branches/tags/commit history, archived
+repositories, and archived data. Check public exposure using authorized GitHub/public web sources, but never submit candidate secrets or repository
+contents to search engines, third-party scanners, or LLMs. Report only repository/path/ref and fully masked evidence; distinguish verified secrets
+from examples/placeholders and false positives. Do not try discovered credentials, modify repositories/devices, or revoke/rotate anything
+automatically. Respect project data restrictions; never access or report student submissions, names, emails, grades, password exports, or password
+managers.
+
 ## Project Overview
 This repository contains Jupyter Notebook tutorials for the **Information Retrieval & Text Mining (IRTM)** course at Maastricht University's Faculty of Science and Engineering (Department of Advanced Computer Sciences). The tutorials are designed for Google Colab execution and cover core NLP/IR concepts.
 
